@@ -1,0 +1,18 @@
+{
+  "name": "tifffile",
+  "version": "1.0.0",
+  "title": "مكتبة tifffile للغة APL",
+  "description": "ملفات TIFF. كلمات عربية للغة APL تلف حزمة tifffile.",
+  "entry": "tifffile_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tifffile"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tifffile"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tifffile"
+}
